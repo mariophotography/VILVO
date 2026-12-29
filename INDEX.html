@@ -1,0 +1,994 @@
+<!DOCTYPE html><html class="dark" lang="en" style="width: 816px; height: 9672px; overflow: hidden; position: relative;"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>ZUNO Studio — Fotografía y Cinematografía Profesional | Riobamba, Ecuador</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "finish-space-black": "#000000",
+                "secondary-fixed": "#e4e2e3",
+                "on-secondary-fixed": "#1b1b1c",
+                "on-surface": "#ffffff",
+                "surface-variant": "#333333",
+                "surface-container-high": "#1a1a1a",
+                "on-tertiary-fixed": "#341000",
+                "finish-pro-blue": "#32374A",
+                "tertiary-fixed-dim": "#ffb693",
+                "tertiary-fixed": "#ffdbcb",
+                "surface-container-highest": "#3f3f46",
+                "on-primary-fixed": "#001b3f",
+                "inactive-fill": "#A1A1A2",
+                "inverse-surface": "#e4e2e4",
+                "on-tertiary": "#562000",
+                "surface-container-lowest": "#000000",
+                "on-secondary-container": "#b6b4b5",
+                "surface-bright": "#39393b",
+                "on-surface-variant": "#a1a1aa",
+                "background": "#000000",
+                "on-error": "#690005",
+                "dotnav-bg": "rgba(0, 0, 0, 0.6)",
+                "on-tertiary-fixed-variant": "#7a3000",
+                "secondary": "#c8c6c7",
+                "on-primary-fixed-variant": "#00458f",
+                "error": "#ffb4ab",
+                "tertiary": "#ffb693",
+                "on-secondary-fixed-variant": "#474648",
+                "error-container": "#93000a",
+                "on-secondary": "#303031",
+                "surface": "#000000",
+                "inverse-primary": "#005cbb",
+                "surface-container-low": "#111111",
+                "surface-glass": "rgba(20, 20, 20, 0.72)",
+                "surface-tint": "#abc7ff",
+                "inverse-on-surface": "#303032",
+                "on-primary-container": "#fcfbff",
+                "surface-dim": "#000000",
+                "on-error-container": "#ffdad6",
+                "on-tertiary-container": "#fffaf9",
+                "primary-fixed": "#d7e2ff",
+                "outline": "#8b919f",
+                "primary": "#abc7ff",
+                "primary-container": "#0071e3",
+                "surface-container": "#18181b",
+                "primary-fixed-dim": "#abc7ff",
+                "on-background": "#ffffff",
+                "tertiary-container": "#c25100",
+                "on-primary": "#002f66",
+                "secondary-fixed-dim": "#c8c6c7",
+                "secondary-container": "#474648",
+                "outline-variant": "#333333"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px",
+                "pro": "28px"
+        },
+        "spacing": {
+                "margin-page": "32px",
+                "stack-lg": "32px",
+                "gutter-component": "16px",
+                "min-tap-target": "56px",
+                "stack-sm": "8px",
+                "stack-md": "16px"
+        },
+        "fontFamily": {
+                "body-lg": [
+                        "inter"
+                ],
+                "headline-lg-mobile": [
+                        "inter"
+                ],
+                "headline-lg": [
+                        "inter"
+                ],
+                "label-sm": [
+                        "inter"
+                ],
+                "headline-xl": [
+                        "inter"
+                ],
+                "label-md": [
+                        "inter"
+                ],
+                "body-md": [
+                        "inter"
+                ]
+        },
+        "fontSize": {
+                "body-lg": [
+                        "19px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-lg-mobile": [
+                        "28px",
+                        {
+                                "lineHeight": "34px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "label-sm": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "letterSpacing": "0.02em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-xl": [
+                        "48px",
+                        {
+                                "lineHeight": "56px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "label-md": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "letterSpacing": "0.01em",
+                                "fontWeight": "500"
+                        }
+                ],
+                "body-md": [
+                        "17px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+  :root {
+    --aap-blur: blur(20px);
+    --aap-background-color: rgba(0, 0, 0, 0.72);
+  }
+  body {
+    background-color: theme('colors.background');
+    color: theme('colors.on-background');
+    -webkit-font-smoothing: antialiased;
+  }
+  .surface-glass-effect {
+    background: theme('colors.surface-glass');
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(7px);
+  }
+  
+  /* Custom scrollbar hiding for horizontal lists */
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  /* Interactive Mouse Effects */
+  .interactive-card {
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    transform: perspective(1000px) rotateX(calc(var(--mouse-y, 0) * 10deg)) rotateY(calc(var(--mouse-x, 0) * 10deg));
+    transform-style: preserve-3d;
+  }
+
+  /* Straightened state for click or auto-straighten in view on tablet/touch */
+  .interactive-card.straightened {
+    --mouse-x: 0 !important;
+    --mouse-y: 0 !important;
+    transform: perspective(1000px) rotateX(0deg) rotateY(0deg) scale(1) !important;
+  }
+  
+  .glow-effect {
+    position: relative;
+    overflow: hidden;
+  }
+  .glow-effect::before {
+    content: '';
+    position: absolute;
+    top: calc(var(--mouse-y, 0.5) * 100%);
+    left: calc(var(--mouse-x, 0.5) * 100%);
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 70%);
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 10;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .glow-effect:hover::before {
+    opacity: 1;
+  }
+
+  .nav-blur {
+    background: var(--aap-background-color);
+    backdrop-filter: var(--aap-blur);
+    -webkit-backdrop-filter: var(--aap-blur);
+  }
+  
+  /* Entrance Animations */
+  .animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+  }
+  
+  .animate-on-scroll.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* 3D Cylindrical Spatial Carousel CSS */
+  .spatial-3d-scene {
+    perspective: 1100px;
+    perspective-origin: 50% 50%;
+  }
+  .spatial-3d-cylinder {
+    transform-style: preserve-3d;
+    transition: transform 0.1s ease-out;
+  }
+  .spatial-card-mesh {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    transform-style: preserve-3d;
+  }
+  .spatial-card-mesh::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(255,255,255,0.15) 0%, rgba(0,0,0,0.6) 100%);
+    pointer-events: none;
+    border-radius: 1rem;
+  }
+</style>
+</head>
+<body class="font-body-lg bg-finish-space-black">
+<!-- TopAppBar Small (Main Nav) -->
+<nav class="fixed top-0 left-0 w-full z-[100] flex justify-between items-center px-margin-page h-[56px] nav-blur border-none">
+<button class="text-on-surface hover:opacity-70 transition-opacity active:scale-95 transition-transform duration-200 flex items-center justify-center w-min-tap-target h-min-tap-target">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 0;">menu</span>
+</button>
+<div class="font-headline-lg-mobile text-headline-lg-mobile font-semibold text-on-surface flex-1 flex justify-center"><img alt="VILVO" class="w-auto object-contain h-12 md:h-[60px]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-33DPZy3uQqnWiR2w09zZNPuB7dCorkPt8GgEyyPEBO1hC_Fure2xvHWE0KgJbLGbksxSr2ajQs-a7nV6bjx3tKD77oAeZvk4u0OsRto5W7g7_lzDbmAJF2jqTWhgaTsn35iVxfy6A0-V-DNxvVIEY92eTFDWuPpfedRNBZBvYcncD8qJhUCgpZt3kE818zCvLicQMxAKLu8KyD59t1nObzlUGVlTxM1bWFravwx3UOyxnTI8ftzt"></div>
+
+</nav>
+<!-- TopAppBar Medium (Product Nav) -->
+<nav class="sticky top-[56px] left-0 w-full z-[90] flex justify-between items-center px-margin-page h-[52px] nav-blur border-b border-outline-variant">
+
+</nav>
+<main class="w-full overflow-hidden pb-stack-lg bg-finish-space-black">
+<!-- Hero Section -->
+<section class="relative w-full h-[80vh] flex flex-col items-center justify-start pt-20 animate-on-scroll is-visible">
+<div class="text-center z-10 px-margin-page">
+<h1 class="font-headline-xl text-headline-xl text-on-surface mb-2 tracking-tight flex justify-center items-center"><img alt="VILVO" class="h-[140px] md:h-[220px] w-auto mx-auto object-contain mt-[78px]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-33DPZy3uQqnWiR2w09zZNPuB7dCorkPt8GgEyyPEBO1hC_Fure2xvHWE0KgJbLGbksxSr2ajQs-a7nV6bjx3tKD77oAeZvk4u0OsRto5W7g7_lzDbmAJF2jqTWhgaTsn35iVxfy6A0-V-DNxvVIEY92eTFDWuPpfedRNBZBvYcncD8qJhUCgpZt3kE818zCvLicQMxAKLu8KyD59t1nObzlUGVlTxM1bWFravwx3UOyxnTI8ftzt"></h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Riobamba - Ecuador</p>
+</div>
+<div class="absolute inset-0 w-full h-full z-0 overflow-hidden">
+<video autoplay="" class="w-full h-full object-cover pointer-events-none border-0" loop="" muted="" playsinline="" preload="auto"><source src="https://raw.githubusercontent.com/mariophotography/videos-web/main/Daniella%20Fiesta%20Cinevo(1)-1-1(1).m4v" type="video/mp4"></video>
+</div>
+</section>
+<!-- Highlights Section -->
+<section class="px-margin-page py-stack-lg flex flex-col gap-stack-md mt-12 animate-on-scroll is-visible"><h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-4 text-center uppercase">el arte de convertir momentos en historias inolvidables&nbsp;</h2><div class="flex overflow-x-auto gap-gutter-component pb-8 snap-x snap-mandatory hide-scrollbar" id="highlights-carousel"><div class="snap-center shrink-0 w-[85vw] md:w-[300px] bg-surface-container-high rounded-pro overflow-hidden relative min-h-[400px] flex flex-col justify-end p-6 group glow-effect interactive-card" style="--mouse-x: 4.273333333333333; --mouse-y: 16.8375;"><div class="absolute inset-0 z-0"><img alt="Bodas" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtaADw3HfjGZBVj0HGRG3hFQZNuTp3aMzUR9tD67XNep_Q2ipHl8Wh9lhH30gaU5hQ1kPPDE_desiX7pZmTKBwJ0rxMx07kN6QoRMsIPXK8lCXUSCM_8UImdRRRkQG-FWTJHWzjpGAHk02HmH2SESSXiwhAo591ZyRMcsIoWxCTAvQJWXTnjitmkwbahKUjp8bePMcygxDBnH-HPfJeB30Wl53QWg7mGXvCV3V1IWYoCx0oyqQUtl_GL2PxGnZKBhMZw" style="image-rendering: crisp-edges; filter: contrast(1.02) saturate(1.02); object-fit: cover; width: 100%;"></div><div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent z-10"></div><div class="relative z-20"><h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-2">Bodas</h3><p class="font-body-md text-body-md text-on-surface-variant">Captura la magia y la emoción dde tu gran dia con calidad cinematográfica</p></div></div><div class="snap-center shrink-0 w-[85vw] md:w-[300px] bg-surface-container-high rounded-pro overflow-hidden relative min-h-[400px] flex flex-col justify-end p-6 group glow-effect interactive-card" style="--mouse-x: 2.852833850033851; --mouse-y: 28.342936863990204;"><div class="absolute inset-0 z-0"><img alt="Quince Años celebration" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 hover:scale-105" src="https://lh3.googleusercontent.com/d/1Unw30D9SqOUh3xRCJV51e0_1gOIfGqAo" style="image-rendering: crisp-edges; filter: contrast(1.02) saturate(1.02); object-fit: cover; width: 100%;"></div><div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent z-10"></div><div class="relative z-20"><h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-2">Quince&nbsp;<div>Años&nbsp;</div></h3><p class="font-body-md text-body-md text-on-surface-variant">Tu fiesta, tu estilo. Guardamos cada instante de tu noche inolvidable</p></div></div><div class="snap-center shrink-0 w-[85vw] md:w-[300px] bg-surface-container-high rounded-pro overflow-hidden relative min-h-[400px] flex flex-col justify-end p-6 group glow-effect interactive-card" style="--mouse-x: 2.0998724673724345; --mouse-y: 16.750622004402075;"><div class="absolute inset-0 z-0"><img alt="Grados" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC2gRQlQ2c_Ab8YKPkwBw-9oGfFUJmAYvAR28dqbh-xFu0rlCca_vr2b_PxIn5gDe8nuEhjHYDDGetijCaS7dtRRi_9TEFvHji7-IXFc8rLC_JEIZ3Vg9NmoRVyW2nMC1RZ7PsPF8Wgp6dAfMjbDmJ2izg55jPfDEPcGCdMPY-qEyoBVX7QBp6MszEptTJ3YKwdXTkX-jpFVRmEKSaeMizX7JVkEGKxYPXwz8ZTcp0ET91Hw4KO3JfrYqmFyOR-LiVzg" style="image-rendering: crisp-edges; filter: contrast(1.02) saturate(1.02); object-fit: cover; width: 100%;"></div><div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent z-10"></div><div class="relative z-20"><h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-2">Grados</h3><p class="font-body-md text-body-md text-on-surface-variant">Celebra tu&nbsp; éxito y la emocion de tu gran logro</p></div></div><div class="snap-center shrink-0 w-[85vw] md:w-[300px] bg-surface-container-high rounded-pro overflow-hidden relative min-h-[400px] flex flex-col justify-end p-6 group glow-effect interactive-card" style="--mouse-x: 1.0845280368968733; --mouse-y: 17.173978499239716;"><div class="absolute inset-0 z-0"><img alt="Quince Años celebration" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB19_-9XLjFdr3aW9FFTWKr_LIvzB9wrYOpoxqTj-wOxn67W3ZPl1zUA47srf9ZSBoEowz9iOP1H59bWGnTh8kfR0YFPO91JzHAVKiBzJnRKzA1bg8zNgA2gjTtpC4oscgx6qKFroEOBvDH-PprYvmrsauqSrAvypheLpmNn0acAYM2RIdeGlpJO21KQPbv-OqQPDbdx0kzSAcc7dMxphDxasGs8GbiBSm49IpelM0gOWCw1s4jvne-dQWQCtcdrlBoXskZM0yYKdOHRQ" style="image-rendering: crisp-edges; filter: contrast(1.02) saturate(1.02); object-fit: cover; width: 100%;"></div><div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent z-10"></div><div class="relative z-20"><h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-2">Corporativo</h3><p class="font-body-md text-body-md text-on-surface-variant">Eleva la imagen de tu empresacon audiovisuales de alto impacto</p></div></div></div></section>
+<!-- Design Section -->
+<section class="px-margin-page py-stack-lg flex flex-col gap-stack-lg mt-12 bg-finish-space-black animate-on-scroll is-visible">
+<div class="text-center mb-8">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-4">EL ARTE DE CADA DETALLE</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Cada imagen merece contar una historia especial. Damos vida a cada fotografía con un estilo único, cuidando cada detalle para que tu recuerdo luzca extraordinario.</p><div>para fotos y videos de acabado impecable&nbsp;</div><p></p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-component">
+<div class="rounded-pro overflow-hidden bg-surface-container-low relative min-h-[300px] glow-effect group hover:shadow-2xl transition-all duration-300 h-[500px]" style="--mouse-x: 2.082103831249819; --mouse-y: 11.938;">
+<img alt="Professional photo editing example" class="w-full h-full object-cover object-center rounded-pro group-hover:scale-105 transition-transform duration-500 hover:scale-105 cursor-pointer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwOjQ2onMTFBIT6GVweoNSOAjrCUF_4hwenmN8pZHoWH2WUxpcQcLQcjfysIE685UuU8QevuYAu6Bv3JQRqznlqJlgAZQCPhbSxNMs8g-Lh66DuJvJfmVEOovEpnjTQE4tUuFOZHLBB5jLbNL82sbIDsE-TbdH5DkzkR7UBmnbUuq5hJbaeSl-A3uURmtIqvExeYCrY3GnI0gkQnpiAcK9smr4IkkirvkjPy7qGGtcYjyaGzt61JBIdAfeYghDlLZjY0cPA04gyxUyqQ" style="image-rendering: -webkit-optimize-contrast; filter: contrast(1.02) brightness(1.02); will-change: transform;">
+</div>
+<div class="rounded-pro overflow-hidden bg-surface-container-low relative min-h-[300px] glow-effect group hover:shadow-2xl transition-all duration-300 h-[500px]" style="--mouse-x: 1.0513148651684905; --mouse-y: 11.938;"><img alt="Estudio Fotográfico Creativo" class="w-full h-full object-cover object-top rounded-pro group-hover:scale-105 transition-transform duration-500 hover:scale-105 cursor-pointer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6V77rU7Ky0lbKzS0sn8y1wbZpzwSgLDqUHlbUqGA22oo8NUAYaaoopG2CWbqoA6WhQbNIW_E872987uelUrJbaTLFJ1AdqFjkICqPiXYvgiQTJYOgor_Scc8MbPIs9bnhnsoJNWj-oXCN4tksNCS8Jv_p4tMM3_N6qBlfvdXMVVotHDlVQWsZ8oJP9Vv6QgBdx9T9Azuk7wi52LEBLTC-HAzWP5oMiUf_DxgUj_Fg40W194UM-veIeWswgLLNBwFRdn2ViJEsPawxCQ" style="image-rendering: -webkit-optimize-contrast; will-change: transform;"></div>
+</div>
+</section>
+<!-- Camera Section -->
+<section class="px-margin-page py-stack-lg flex flex-col gap-stack-lg mt-12 animate-on-scroll is-visible">
+<div class="text-center mb-8">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-4">HISTORIAS EN IMAGENES</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">A big zoom forward. Up to 8x optical-quality zoom.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-component">
+<div class="w-full bg-surface-container-high rounded-pro overflow-hidden relative h-[400px] md:col-span-2 group interactive-card glow-effect straightened" id="independent-lens-photo-card" style="--mouse-x: 1.0252684380433232; --mouse-y: 13.0375;">
+<img alt="iPhone 17 Pro camera system" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" id="independent-lens-photo-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOy5r2247TKlmNg4HJxy4FifkwqutTDGQzOGPeXxPGJCFoi8Xq8YTQ7erkUsCLn1sorBhDsfEy4Vbt8e70edvI7_qtTSyU8fNP6pvwNdoUVFFIznkDsR5DDWwhhPIF-84M71Vv8sUxNqxIYixpm3IeN8rPN7wEbdkjDz-TVe7DYPXM4m1-pUBEJMs_GgMM2is_bfjSlUJUHr2YJ4b4cPyG_K1_nvSFSKqLfEan3NXmg-hYFGVmcna9qAXWQHK_SM2tNb0BcYTnIDJ4Yg" style="image-rendering: crisp-edges; filter: contrast(1.02) brightness(1.02); object-fit: cover; object-position: center center; will-change: transform;">
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent flex flex-col justify-end p-8">
+<h3 class="font-headline-lg-mobile text-on-surface">Like having 8 pro lenses in your pocket.</h3>
+</div>
+</div>
+<div class="w-full bg-surface-container-high rounded-pro overflow-hidden relative h-[400px] group interactive-card glow-effect straightened" style="--mouse-x: 2.082103831249819; --mouse-y: 11.9975;">
+<div class="w-full flex-1 overflow-hidden rounded-lg mt-2"><img alt="Estudio Fotográfico Creativo" class="w-full h-full object-cover object-top rounded-lg group-hover:scale-105 transition-transform duration-500 hover:scale-105 cursor-pointer" src="https://lh3.googleusercontent.com/d/1nAx-bHa_hOMVqukSENPGa3pdaPx_Bl5Y" style="image-rendering: -webkit-optimize-contrast; will-change: transform;"></div>
+<div class="absolute bottom-4 left-4 surface-glass-effect px-4 py-2 rounded-full">
+<span class="font-label-sm text-label-sm text-on-surface">200 mm</span>
+</div>
+</div>
+<div class="w-full bg-surface-container-high rounded-pro overflow-hidden relative h-[400px] group interactive-card glow-effect straightened" style="--mouse-x: 0.9736236004697816; --mouse-y: 13.982089090504731;">
+<img alt="Macro shot" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/d/1EfJCpluiZOQqWz5g_QW5NrpMBnaaXYan" style="image-rendering: crisp-edges; object-fit: cover; object-position: center bottom; transform-origin: center bottom;">
+<div class="absolute bottom-4 left-4 surface-glass-effect px-4 py-2 rounded-full">
+<span class="font-label-sm text-label-sm text-on-surface">Macro</span>
+</div>
+</div>
+<div class="w-full bg-surface-container-high rounded-pro overflow-hidden relative h-[400px] md:col-span-2 group interactive-card glow-effect" style="--mouse-x: 1.0252684380433232; --mouse-y: 10.9575;">
+<img alt="Golden Autumn" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 rounded-pro" src="https://lh3.googleusercontent.com/d/1G7_Rf-x25cIOgSs7mge-qdnUX3FZqM6B" style="image-rendering: crisp-edges; object-fit: cover; object-position: center center;">
+<div class="absolute bottom-4 left-4 surface-glass-effect px-4 py-2 rounded-full">
+<span class="font-label-sm text-label-sm text-on-surface">Night mode</span>
+</div>
+</div>
+<div class="w-full bg-surface-container-high rounded-pro overflow-hidden relative h-[400px] md:col-span-2 group interactive-card glow-effect" style="--mouse-x: 0.9185855325970484; --mouse-y: 12.068096878385294;">
+<img alt="Boda - Fotografía profesional" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/d/15g43l6POhyQzi1ynJHD8IxT2tjuhfIJw" style="image-rendering: crisp-edges; object-fit: cover; object-position: center bottom; transform-origin: center bottom; transform: translateY(60px);">
+<div class="absolute bottom-4 left-4 surface-glass-effect px-4 py-2 rounded-full">
+<span class="font-label-sm text-label-sm text-on-surface">Pro Optics</span>
+</div>
+</div>
+<div class="w-full bg-surface-container-high rounded-pro overflow-hidden relative h-[400px] group interactive-card glow-effect" style="--mouse-x: 1.821364841247633; --mouse-y: 11.633795326349718;">
+<img alt="48MP Fusion portrait" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/d/1H7FAxj1OpKnab6VdT28QkFbf_DmnX86u" style="image-rendering: crisp-edges; object-fit: cover; width: 100%; height: 100%;">
+<div class="absolute bottom-4 left-4 surface-glass-effect px-4 py-2 rounded-full">
+<span class="font-label-sm text-label-sm text-on-surface">48MP Fusion</span>
+</div>
+</div>
+<div class="w-full bg-surface-container-high rounded-pro overflow-hidden relative h-[400px] group interactive-card glow-effect" style="--mouse-x: 0.9568482198638227; --mouse-y: 12.466591967229007;">
+<img alt="Quinceañera portrait" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/d/1YzfuOj4e7Bt6OKWDKDSX2ArGImlThU6M" style="image-rendering: crisp-edges; object-fit: cover; object-position: center top;">
+<div class="absolute bottom-4 left-4 surface-glass-effect px-4 py-2 rounded-full">
+<span class="font-label-sm text-label-sm text-on-surface">Pro Performance</span>
+</div>
+</div>
+<div class="w-full bg-surface-container-high rounded-pro overflow-hidden relative h-[400px] md:col-span-2 group interactive-card glow-effect" style="--mouse-x: 1.0252684380433232; --mouse-y: 7.8375;">
+<img alt="Boda - Fotografía profesional" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/d/1kHSFAW-VyCb6RlBSBt169rCUtofrIWYi" style="image-rendering: crisp-edges; object-fit: cover; object-position: center bottom; transform-origin: center bottom; transform: translateY(60px);">
+<div class="absolute bottom-4 left-4 surface-glass-effect px-4 py-2 rounded-full">
+<span class="font-label-sm text-label-sm text-on-surface">Pro Optics</span>
+</div>
+</div></div>
+</section>
+<!-- Pro Video Section -->
+<section class="px-margin-page py-stack-lg flex flex-col gap-stack-lg mt-12 bg-finish-space-black animate-on-scroll is-visible">
+<div class="text-center mb-8">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-4">UNA EXPERIENCIA PARA CONTAR</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Nos encanta ser parte de esos momentos que marcan tu vida. Cuéntanos qué tienes en mente y hagamos juntos algo extraordinario.</p>
+</div>
+</section>
+<!-- Performance Section -->
+<section class="px-margin-page py-stack-lg flex flex-col items-center justify-center w-full max-w-5xl mx-auto my-8"><div class="w-full relative group"><div class="absolute -inset-1.5 bg-gradient-to-r from-amber-500/20 via-white/5 to-amber-500/20 rounded-3xl blur-[30px] opacity-75 group-hover:opacity-100 transition duration-700 pointer-events-none"></div><div class="w-full rounded-2xl md:rounded-3xl overflow-hidden shadow-2xl border border-white/15 bg-black relative aspect-video flex items-center justify-center"><video autoplay="" class="w-full h-full object-cover absolute inset-0 rounded-2xl md:rounded-3xl pointer-events-none border-0" loop="" muted="" playsinline="" preload="auto"><source src="https://raw.githubusercontent.com/mariophotography/videos-web/main/Img%207449-1-1.m4v" type="video/mp4"></video><div class="absolute top-4 left-4 md:top-6 md:left-6 z-20 flex items-center gap-2 pointer-events-none"><div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/60 border border-white/20 backdrop-blur-md shadow-lg"><span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span><span class="text-[11px] font-mono tracking-widest text-amber-300 uppercase font-semibold">4K UHD • 60FPS • CINEMATIC REEL</span></div></div><div class="absolute bottom-0 inset-x-0 p-6 md:p-8 z-10 pointer-events-none flex flex-col justify-end bg-gradient-to-t from-black/95 via-black/60 to-transparent"><div class="inline-flex items-center gap-2 text-amber-400 text-xs font-mono tracking-wider uppercase mb-1"><span class="material-symbols-outlined text-[16px]">movie</span><span>Cinematografía Emocional • Color Grading RAW</span></div><h2 class="text-2xl md:text-3xl font-bold text-white tracking-tight mb-2">Historias Que Cobran Vida</h2><p class="text-xs md:text-sm text-slate-300 font-light max-w-xl leading-relaxed">Cada encuadre, mirada y emoción capturados con ritmo cinematográfico de ultra alta definición y la más alta sensibilidad estética.</p></div></div></div></section>
+<!-- Apple Intelligence Section -->
+<section class="px-margin-page py-stack-lg flex flex-col gap-stack-lg mt-12 animate-on-scroll bg-finish-space-black is-visible">
+<div class="text-center mb-8">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-4">HAGAMOS ALGO INOLVIDABLE</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Tu próximo gran recuerdo puede comenzar aquí. Estamos listos para escuchar tu idea y convertirla en imágenes que perduren en el tiempo.</p>
+</div>
+</section>
+<!-- Comparison Section -->
+<section class="px-margin-page py-stack-lg flex flex-col gap-stack-lg mt-12 border-t border-outline-variant bg-finish-space-black animate-on-scroll is-visible">
+<div class="text-center mb-8">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-4">NUESTROS PAQUETES</h2>
+</div>
+<div class="flex flex-col md:flex-row gap-gutter-component justify-center">
+<div class="flex-1 bg-surface-container-low p-6 rounded-pro flex flex-col gap-4 text-center group hover:bg-surface-container transition-colors duration-300"><div class="text-left"><h3 class="font-headline-lg-mobile text-on-surface font-bold uppercase tracking-tight">01. ESENCIAL</h3><p class="font-label-sm text-on-surface-variant uppercase tracking-widest text-xs mt-1">LA ESENCIA DE TU HISTORIA</p></div><div class="w-full h-56 overflow-hidden rounded-2xl my-2 shadow-md relative"><img alt="01. Esencial - La esencia de tu historia" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/d/1XyYNkFh2E68cuznFt9MKWqSIzx7TFrSV"></div><div class="text-left my-1"><div class="text-3xl font-extrabold text-on-surface mb-2 font-headline-lg">$350</div><span class="inline-block px-3 py-1 rounded-full bg-white/10 text-on-surface text-[11px] font-semibold tracking-wider uppercase border border-white/15">4 HORAS DE COBERTURA</span></div><div class="text-left mt-2"><h4 class="text-base font-bold text-on-surface mb-3">Fotografía profesional</h4><ul class="text-sm text-slate-300 space-y-2 text-left"><li class="flex items-start gap-2"><span class="text-on-surface select-none">•</span><span>Cobertura fotográfica de tu evento.</span></li><li class="flex items-start gap-2"><span class="text-on-surface select-none">•</span><span>Selección de hasta 150 fotografías finales.</span></li><li class="flex items-start gap-2"><span class="text-on-surface select-none">•</span><span>Edición y retoque profesional.</span></li><li class="flex items-start gap-2"><span class="text-on-surface select-none">•</span><span>Galería privada para visualizar y seleccionar tus imágenes.</span></li><li class="flex items-start gap-2"><span class="text-on-surface select-none">•</span><span>Entrega digital en alta resolución.</span></li></ul><p class="italic text-xs text-on-surface-variant mt-4 pt-3 border-t border-white/10">Ideal para capturar los momentos más importantes de tu celebración.</p></div></div>
+<div class="flex-1 bg-surface-container-low p-6 rounded-pro flex flex-col gap-4 text-center group hover:bg-surface-container transition-colors duration-300"><div class="text-left"><h3 class="font-headline-lg-mobile text-on-surface font-bold uppercase tracking-tight">02. pREMIUN</h3><p class="font-label-sm text-on-surface-variant uppercase tracking-widest text-xs mt-1">UNA EXPERIENCIA COMPLETA&nbsp;</p></div><div class="w-full h-56 overflow-hidden rounded-2xl my-2 shadow-md relative"><img alt="01. Esencial - La esencia de tu historia" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/d/12sfvwTBlwn9bPLbM3lg6Use8LDiLGNTd"></div><div class="text-left my-1"><div class="text-3xl font-extrabold text-on-surface mb-2 font-headline-lg">$650</div><span class="inline-block px-3 py-1 rounded-full bg-white/10 text-on-surface text-[11px] font-semibold tracking-wider uppercase border border-white/15">7 HORAS DE COBERTURA</span></div><div class="text-left mt-2"><h4 class="text-base font-bold text-on-surface mb-3">Fotografía y video profesional</h4><ul class="text-sm text-slate-300 space-y-2 text-left"><li class="flex items-start gap-2"><span class="text-on-surface select-none">•</span><span>Cobertura fotográfica y videográfica&nbsp; de tu evento.</span></li><li class="flex items-start gap-2"><span class="text-on-surface select-none">•</span><span>Selección de hasta 250 fotografías finales.</span></li><li class="flex items-start gap-2"><span class="text-on-surface select-none">•</span><span>Edición y retoque profesional.</span></li><li class="flex items-start gap-2"><span class="text-on-surface select-none">•</span><span>Video resumen cinematograficoágenes.</span></li><li class="flex items-start gap-2"><span class="text-on-surface select-none">•</span><span>Entrega digital en alta resolución.</span></li></ul><p class="italic text-xs text-on-surface-variant mt-4 pt-3 border-t border-white/10">Una cobertura más amplia para conservar cada emoción y los momentos más especiales de tu celebración.</p></div></div>
+<div class="flex-1 bg-surface-container-low p-6 rounded-pro flex flex-col gap-4 text-center group hover:bg-surface-container transition-colors duration-300"><div class="text-left"><h3 class="font-headline-lg-mobile text-on-surface font-bold uppercase tracking-tight">03.SIGNATURE</h3><p class="font-label-sm text-on-surface-variant uppercase tracking-widest text-xs mt-1">UNA HISTORIA EXTRAORDINARIA</p></div><div class="w-full h-56 overflow-hidden rounded-2xl my-2 shadow-md relative"><img alt="01. Esencial - La esencia de tu historia" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/d/1O_pt_kerk9tC8-Fh5P5dZgq_S1OE2rV8"></div><div class="text-left my-1"><div class="text-3xl font-extrabold text-on-surface mb-2 font-headline-lg">$900</div><span class="inline-block px-3 py-1 rounded-full bg-white/10 text-on-surface text-[11px] font-semibold tracking-wider uppercase border border-white/15">10 HORAS DE COBERTURA</span></div><div class="text-left mt-2"><h4 class="text-base font-bold text-on-surface mb-3">Fotografía, video y álbum premium</h4><ul class="text-sm text-slate-300 space-y-2 text-left"><li class="flex items-start gap-2"><span class="text-on-surface select-none">•</span><span>Cobertura fotográfica y videográfica del evento.</span></li><li class="flex items-start gap-2"><span class="text-on-surface select-none">•</span><span>Selección de hasta 350 fotografías finales.</span></li><li class="flex items-start gap-2"><span class="text-on-surface select-none">•</span><span>Edición y retoque profesional.</span></li><li class="flex items-start gap-2"><span class="text-on-surface select-none">•</span><span>Video cinematográfico.</span></li><li class="flex items-start gap-2"><span class="text-on-surface select-none">•</span><span>Reel vertical para redes sociales.</span></li><li class="flex items-start gap-2"><span class="text-on-surface select-none">•</span><span>Álbum fotográfico impreso personalizado.</span></li><li class="flex items-start gap-2"><span class="text-on-surface select-none">•</span><span>Galería privada digital.</span></li><li class="flex items-start gap-2"><span class="text-on-surface select-none">•</span><span>Entrega digital en alta resolución.</span></li></ul><p class="italic text-xs text-on-surface-variant mt-4 pt-3 border-t border-white/10">Una experiencia completa, con recuerdos que podrás revivir y conservar para siempre.</p></div></div>
+</div>
+</section>
+<!-- 3D Spatial Gallery Section -->
+<section class="relative w-full py-16 px-4 md:px-margin-page bg-finish-space-black overflow-hidden border-t border-surface-variant/40 animate-on-scroll is-visible" id="spatial-gallery-section">
+<div class="max-w-5xl mx-auto flex flex-col items-center text-center relative z-20 mb-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 backdrop-blur-md mb-3">
+<span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+<span class="text-xs uppercase tracking-widest text-amber-300 font-mono font-medium">// ESPACIO INMERSIVO</span>
+</div>
+<h2 class="font-headline-lg md:text-4xl text-on-surface tracking-tight font-semibold uppercase mb-2"><span style="font-size: 2.25rem; letter-spacing: -0.025em;">TUS RECUERDOS, NUESTRA PASIÓN</span><br></h2>
+<p class="text-sm md:text-base text-on-surface-variant max-w-xl">Cada momento merece ser conservado con arte, sensibilidad y profesionalismo. Ponemos nuestra experiencia en cada imagen para que tus recuerdos permanezcan para siempre.</p>
+</div>
+<!-- 3D Cylindrical Container -->
+<div class="relative w-full h-[540px] md:h-[620px] max-w-6xl mx-auto rounded-3xl overflow-hidden bg-gradient-to-b from-neutral-950 via-black to-neutral-950 border border-white/15 shadow-[0_0_50px_rgba(0,0,0,0.8)] select-none">
+<!-- Ambient Lighting Glows & Starfield Canvas -->
+<canvas class="absolute inset-0 pointer-events-none z-0 w-full h-full opacity-60" id="spatial-stars-canvas" width="956" height="619"></canvas>
+<div class="absolute inset-0 pointer-events-none z-0">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[340px] md:w-[600px] h-[340px] md:h-[600px] bg-amber-500/10 rounded-full blur-[100px]"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[240px] md:w-[420px] h-[240px] md:h-[420px] bg-sky-500/5 rounded-full blur-[90px]"></div>
+</div>
+<!-- 3D Perspective Viewport -->
+<div class="spatial-3d-scene w-full h-full cursor-grab active:cursor-grabbing flex items-center justify-center relative z-10" id="spatial-scene">
+<div class="spatial-3d-cylinder relative w-[220px] h-[320px] md:w-[250px] md:h-[360px]" id="spatial-cylinder" style="transform: rotateY(-10360deg);">
+<!-- Card 1: Abuelita sonriendo -->
+<div class="spatial-card-mesh absolute inset-0 rounded-2xl overflow-hidden border border-amber-400/40 shadow-2xl cursor-pointer group bg-neutral-900 transition-all duration-300 hover:border-amber-400" data-category="Fine Art Studio" data-desc="Retrato intimista atemporal en clave baja capturando calidez y autenticidad pura." data-index="0" data-title="Sonrisa Genuina" style="transform: rotateY(0deg) translateZ(380px);">
+<img alt="Retrato Señora Sonriente" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/d/1fOHL0Yg_qrULDRIiIrUO1D92RgQoRhBl">
+<div class="absolute bottom-2 inset-x-2 p-2.5 rounded-xl backdrop-blur-md bg-black/70 border border-white/10 z-10">
+<span class="text-[10px] font-mono uppercase text-amber-300 tracking-wider block">Fine Art</span>
+<h4 class="text-white text-xs font-semibold truncate">Sonrisa Genuina</h4>
+</div>
+</div>
+<!-- Card 2: Chica cabello castaño con aretes / Belleza -->
+<div class="spatial-card-mesh absolute inset-0 rounded-2xl overflow-hidden border border-amber-400/40 shadow-2xl cursor-pointer group bg-neutral-900 transition-all duration-300 hover:border-amber-400" data-category="Editorial Belleza" data-desc="Iluminación comercial de alta definición con foco de realce en texturas y expresión sutil." data-index="1" data-title="Retrato Belleza Estudio" style="transform: rotateY(45deg) translateZ(380px);">
+<img alt="Retrato Belleza Estudio" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/d/1nAx-bHa_hOMVqukSENPGa3pdaPx_Bl5Y">
+<div class="absolute bottom-2 inset-x-2 p-2.5 rounded-xl backdrop-blur-md bg-black/70 border border-white/10 z-10">
+<span class="text-[10px] font-mono uppercase text-amber-300 tracking-wider block">Belleza</span>
+<h4 class="text-white text-xs font-semibold truncate">Retrato Belleza Estudio</h4>
+</div>
+</div>
+<!-- Card 3: Quinceañera vestido rosa en agaves -->
+<div class="spatial-card-mesh absolute inset-0 rounded-2xl overflow-hidden border border-amber-400/40 shadow-2xl cursor-pointer group bg-neutral-900 transition-all duration-300 hover:border-amber-400" data-category="Quince Años" data-desc="Sesión conmemorativa en campo de agaves azul con vestido de gala y luz dorada crepuscular." data-index="2" data-title="Quinceañera en Campo de Agaves" style="transform: rotateY(90deg) translateZ(380px);">
+<img alt="Quinceañera en Campo de Agaves" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/d/1Unw30D9SqOUh3xRCJV51e0_1gOIfGqAo">
+<div class="absolute bottom-2 inset-x-2 p-2.5 rounded-xl backdrop-blur-md bg-black/70 border border-white/10 z-10">
+<span class="text-[10px] font-mono uppercase text-amber-300 tracking-wider block">Quince Años</span>
+<h4 class="text-white text-xs font-semibold truncate">Campo de Agaves</h4>
+</div>
+</div>
+<!-- Card 4: Boda Lago y Velo al Viento -->
+<div class="spatial-card-mesh absolute inset-0 rounded-2xl overflow-hidden border border-amber-400/40 shadow-2xl cursor-pointer group bg-neutral-900 transition-all duration-300 hover:border-amber-400" data-category="Bodas Cinevo" data-desc="Composición nupcial épica en la ribera del lago con velo ondeante y dramatismo cinematográfico." data-index="3" data-title="Boda Lago y Velo al Viento" style="transform: rotateY(135deg) translateZ(380px);">
+<img alt="Boda Lago y Velo al Viento" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/d/1kHSFAW-VyCb6RlBSBt169rCUtofrIWYi">
+<div class="absolute bottom-2 inset-x-2 p-2.5 rounded-xl backdrop-blur-md bg-black/70 border border-white/10 z-10">
+<span class="text-[10px] font-mono uppercase text-amber-300 tracking-wider block">Bodas</span>
+<h4 class="text-white text-xs font-semibold truncate">Lago &amp; Velo al Viento</h4>
+</div>
+</div>
+<!-- Card 5: Hermanos vestidos de blanco -->
+<div class="spatial-card-mesh absolute inset-0 rounded-2xl overflow-hidden border border-amber-400/40 shadow-2xl cursor-pointer group bg-neutral-900 transition-all duration-300 hover:border-amber-400" data-category="Estudio Familia" data-desc="Retrato de complicidad y frescura grupal en estudio en clave alta con vestimenta blanca unificada." data-index="4" data-title="Estudio Hermanos" style="transform: rotateY(180deg) translateZ(380px);">
+<img alt="Estudio Hermanos" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/d/1XyYNkFh2E68cuznFt9MKWqSIzx7TFrSV">
+<div class="absolute bottom-2 inset-x-2 p-2.5 rounded-xl backdrop-blur-md bg-black/70 border border-white/10 z-10">
+<span class="text-[10px] font-mono uppercase text-amber-300 tracking-wider block">Familia</span>
+<h4 class="text-white text-xs font-semibold truncate">Hermanos &amp; Familia</h4>
+</div>
+</div>
+<!-- Card 6: Gala Roja al Atardecer -->
+<div class="spatial-card-mesh absolute inset-0 rounded-2xl overflow-hidden border border-amber-400/40 shadow-2xl cursor-pointer group bg-neutral-900 transition-all duration-300 hover:border-amber-400" data-category="Moda &amp; Alta Costura" data-desc="Retrato dramático de gala en colina exterior bajo nubes tempestuosas al atardecer." data-index="5" data-title="Gala Roja al Atardecer" style="transform: rotateY(225deg) translateZ(380px);">
+<img alt="Gala Roja al Atardecer" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/d/1QoOQBeALF2kD_Bo8HEmavutLCRWC07jf">
+<div class="absolute bottom-2 inset-x-2 p-2.5 rounded-xl backdrop-blur-md bg-black/70 border border-white/10 z-10">
+<span class="text-[10px] font-mono uppercase text-amber-300 tracking-wider block">Alta Costura</span>
+<h4 class="text-white text-xs font-semibold truncate">Gala Roja al Atardecer</h4>
+</div>
+</div>
+<!-- Card 7: Trigal Dorado -->
+<div class="spatial-card-mesh absolute inset-0 rounded-2xl overflow-hidden border border-amber-400/40 shadow-2xl cursor-pointer group bg-neutral-900 transition-all duration-300 hover:border-amber-400" data-category="Exteriores Editorial" data-desc="Retrato fine-art entre flores silvestres doradas y bosque otoñal iluminado por el sol." data-index="6" data-title="Retrato Trigal Dorado" style="transform: rotateY(270deg) translateZ(380px);">
+<img alt="Retrato Trigal Dorado" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/d/18HrEOFi8w1TseW4k6CFiykm8nIG2GVZ8">
+<div class="absolute bottom-2 inset-x-2 p-2.5 rounded-xl backdrop-blur-md bg-black/70 border border-white/10 z-10">
+<span class="text-[10px] font-mono uppercase text-amber-300 tracking-wider block">Exteriores</span>
+<h4 class="text-white text-xs font-semibold truncate">Trigal Dorado</h4>
+</div>
+</div>
+<!-- Card 8: Quinceañera Gala Glamour -->
+<div class="spatial-card-mesh absolute inset-0 rounded-2xl overflow-hidden border border-amber-400/40 shadow-2xl cursor-pointer group bg-neutral-900 transition-all duration-300 hover:border-amber-400" data-category="Gala &amp; Quince Años" data-desc="Retrato editorial con vestido de tul dorado y tiara, capturado con óptica f/1.4." data-index="7" data-title="Quinceañera Princesa" style="transform: rotateY(315deg) translateZ(380px);">
+<img alt="Quinceañera Princesa" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/d/1YzfuOj4e7Bt6OKWDKDSX2ArGImlThU6M">
+<div class="absolute bottom-2 inset-x-2 p-2.5 rounded-xl backdrop-blur-md bg-black/70 border border-white/10 z-10">
+<span class="text-[10px] font-mono uppercase text-amber-300 tracking-wider block">Quince Años</span>
+<h4 class="text-white text-xs font-semibold truncate">Princesa Glamour</h4>
+</div>
+</div>
+</div>
+</div>
+<!-- HUD Status & Navigation Controls -->
+<div class="absolute bottom-5 inset-x-0 z-20 flex flex-col items-center gap-3 px-4 pointer-events-none">
+<div class="inline-flex items-center gap-4 px-5 py-2.5 rounded-full bg-black/85 backdrop-blur-xl border border-white/20 shadow-2xl pointer-events-auto">
+<button class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/25 active:scale-95 text-on-surface flex items-center justify-center transition-all duration-200 cursor-pointer" id="spatial-prev-btn" title="Foto anterior">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+</button>
+<div class="flex items-center gap-2 px-2">
+<span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
+<span class="font-mono text-xs text-white/90 font-medium tracking-wider" id="spatial-photo-counter">7 / 8</span>
+<span class="text-white/30 text-xs">|</span>
+<span class="text-xs text-amber-300 font-medium max-w-[150px] truncate" id="spatial-photo-title">Retrato Trigal Dorado</span>
+</div>
+<button class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/25 active:scale-95 text-on-surface flex items-center justify-center transition-all duration-200 cursor-pointer" id="spatial-next-btn" title="Siguiente foto">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+<span class="text-[11px] text-white/50 tracking-wider font-mono">Arrastra para rotar • Toca para ampliar</span>
+</div>
+</div>
+</section>
+<section class="py-16 px-4 md:px-margin-page border-t border-white/10 relative z-10 bg-black" id="contacto">
+<div class="max-w-6xl mx-auto">
+<!-- Header -->
+<div class="text-center mb-12">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 backdrop-blur-md mb-3">
+<span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+<span class="text-[11px] font-mono tracking-widest uppercase text-amber-300 font-medium">// RIOBAMBA, ECUADOR</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-4xl text-white tracking-tight font-semibold uppercase mb-3">Hablemos de tu Próxima Historia</h2>
+<p class="text-sm md:text-base text-slate-400 max-w-2xl mx-auto font-light leading-relaxed">Agenda tu cita o reserva tu cobertura directamente en nuestro estudio creativo. Disponibles para eventos en todo Ecuador y destinos internacionales.</p>
+</div>
+<!-- Main Grid: Location & Form -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start mb-12">
+<!-- Location Card with Interactive Google Maps -->
+<div class="bg-surface-container-low border border-white/10 rounded-2xl p-6 md:p-8 flex flex-col gap-6">
+<div>
+<div class="inline-block text-[10px] font-mono uppercase tracking-widest text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded mb-2 border border-amber-400/40">Estudio Creativo</div>
+<h3 class="text-xl font-semibold text-white tracking-tight">Estudio Central ZUNO</h3>
+<p class="text-xs text-slate-400 mt-1 flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-amber-400">location_on</span>
+            Alejandro Carrión y Benjamín Carrión (esquina), sector ECU 911, Riobamba, Ecuador</p>
+</div>
+<!-- Google Maps Embed Container -->
+<div class="w-full h-56 rounded-xl overflow-hidden border border-white/15 relative shadow-lg"><div class="w-full h-full bg-neutral-900 relative overflow-hidden flex items-center justify-center"><svg class="w-full h-full" viewBox="0 0 400 224" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="224" fill="#0b0d12"></rect><g stroke="#1a1f29" stroke-width="1"><line x1="0" y1="40" x2="400" y2="40"></line><line x1="0" y1="80" x2="400" y2="80"></line><line x1="0" y1="160" x2="400" y2="160"></line><line x1="0" y1="200" x2="400" y2="200"></line><line x1="60" y1="0" x2="60" y2="224"></line><line x1="120" y1="0" x2="120" y2="224"></line><line x1="280" y1="0" x2="280" y2="224"></line><line x1="340" y1="0" x2="340" y2="224"></line></g><rect x="18" y="18" width="90" height="50" rx="4" fill="#12161f"></rect><rect x="292" y="18" width="90" height="50" rx="4" fill="#12161f"></rect><rect x="18" y="148" width="90" height="56" rx="4" fill="#12161f"></rect><rect x="292" y="148" width="90" height="56" rx="4" fill="#12161f"></rect><line x1="0" y1="116" x2="400" y2="116" stroke="#272d3d" stroke-width="14"></line><line x1="0" y1="116" x2="400" y2="116" stroke="#3b4459" stroke-width="1" stroke-dasharray="6 6"></line><line x1="196" y1="0" x2="196" y2="224" stroke="#272d3d" stroke-width="14"></line><line x1="196" y1="0" x2="196" y2="224" stroke="#3b4459" stroke-width="1" stroke-dasharray="6 6"></line><circle cx="196" cy="116" r="10" fill="#1e2433" stroke="#475269" stroke-width="1.5"></circle><text x="24" y="119" fill="#94a3b8" font-size="9" font-family="monospace" letter-spacing="0.8">ALEJANDRO CARRIÓN</text><text x="188" y="85" fill="#94a3b8" font-size="9" font-family="monospace" letter-spacing="0.8" transform="rotate(-90 188 85)">BENJAMÍN CARRIÓN</text><g transform="translate(250, 58)"><rect x="0" y="0" width="82" height="24" rx="6" fill="#171b24" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1"></rect><circle cx="12" cy="12" r="3.5" fill="#38bdf8"></circle><text x="21" y="15" fill="#e2e8f0" font-size="9" font-family="monospace" font-weight="600">ECU 911</text></g><g transform="translate(196, 116)"><circle cx="0" cy="0" r="18" fill="#fbbf24" fill-opacity="0.18"></circle><circle cx="0" cy="0" r="8" fill="#fbbf24"></circle><circle cx="0" cy="0" r="3" fill="#000000"></circle></g></svg><div class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/80 border border-amber-400/40 backdrop-blur-md flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-amber-400"></span><span class="text-[10px] font-mono uppercase tracking-wider text-amber-300 font-semibold">VILVO Studio</span></div><div class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/80 border border-white/15 backdrop-blur-md"><span class="text-[10px] font-mono text-slate-300">Sector ECU 911 • Riobamba</span></div></div></div>
+<!-- Studio Info Details -->
+<div class="space-y-3 text-xs border-t border-white/10 pt-4">
+<div class="flex items-start gap-2.5 text-slate-300">
+<span class="material-symbols-outlined text-[18px] text-amber-400 shrink-0">schedule</span>
+<span><strong class="text-white font-medium">Horario:</strong> Lunes a Sábado: 09:00 – 19:00 <span class="text-slate-400 block text-[11px]">Atención personalizada con cita previa.</span></span>
+</div>
+<div class="flex items-center gap-2.5 text-slate-300">
+<span class="material-symbols-outlined text-[18px] text-amber-400 shrink-0">call</span>
+<span><strong class="text-white font-medium">WhatsApp Directo:</strong> <a class="text-amber-400 hover:underline" href="https://wa.me/593987510407" target="_blank" rel="noopener noreferrer">+593 98 751 0407</a> / <a class="text-amber-400 hover:underline" href="https://wa.me/593999938328" target="_blank" rel="noopener noreferrer">+593 99 993 8328</a></span>
+</div>
+<div class="flex items-center gap-2.5 text-slate-300">
+<span class="material-symbols-outlined text-[18px] text-amber-400 shrink-0">mail</span>
+<span><strong class="text-white font-medium">Email:</strong> <a class="text-amber-400 hover:underline" href="mailto:vilvoworkspace@gmail.com">vilvoworkspace@gmail.com</a></span>
+</div>
+</div>
+<div class="pt-2 flex flex-wrap gap-3"><div class="flex flex-col gap-2.5 w-full"><a class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl border border-white/20 text-xs text-white font-medium hover:bg-white/10 transition-colors uppercase tracking-wider text-center" href="https://maps.google.com/maps?q=Alejandro+Carrion+y+Benjamin+Carrion,+ECU+911,+Riobamba,+Ecuador" target="_blank"><span class="material-symbols-outlined text-[16px]">map</span>Cómo Llegar</a><span class="text-[11px] font-mono uppercase tracking-widest text-slate-400 text-center mt-1">Chatea con Nosotros</span><div class="grid grid-cols-2 gap-2.5 w-full"><a class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-3 rounded-xl bg-white/10 border border-white/20 text-xs text-amber-300 font-medium hover:bg-white/20 transition-colors uppercase tracking-wider text-center" href="https://wa.me/593987510407" rel="noopener noreferrer" target="_blank"><svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.453 3.484 1.328 5l-1.391 5.063 5.188-1.359c1.469.797 3.125 1.219 4.844 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.469-5.266-4.672-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.609-.391.813-.391.203 0 .406.016.578.016.188 0 .438-.078.688.531.25.609.859 2.109.938 2.266.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.406-.469.547-.156.156-.313.328-.141.641.172.313.781 1.281 1.672 2.078 1.156 1.031 2.125 1.344 2.438 1.5.313.156.484.125.672-.078.188-.203.781-.906.984-1.219.203-.313.406-.266.688-.156.281.109 1.797.844 2.109 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"></path></svg><span>098 751 0407</span></a><a class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-3 rounded-xl bg-white/10 border border-white/20 text-xs text-amber-300 font-medium hover:bg-white/20 transition-colors uppercase tracking-wider text-center" href="https://wa.me/593999938328" rel="noopener noreferrer" target="_blank"><svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.453 3.484 1.328 5l-1.391 5.063 5.188-1.359c1.469.797 3.125 1.219 4.844 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.469-5.266-4.672-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.609-.391.813-.391.203 0 .406.016.578.016.188 0 .438-.078.688.531.25.609.859 2.109.938 2.266.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.406-.469.547-.156.156-.313.328-.141.641.172.313.781 1.281 1.672 2.078 1.156 1.031 2.125 1.344 2.438 1.5.313.156.484.125.672-.078.188-.203.781-.906.984-1.219.203-.313.406-.266.688-.156.281.109 1.797.844 2.109 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"></path></svg><span>099 993 8328</span></a></div></div></div>
+</div>
+<!-- Interactive Booking / Inquiry Form -->
+<div class="bg-surface-container-low border border-white/10 rounded-2xl p-6 md:p-8 flex flex-col justify-between">
+<div>
+<div class="inline-block text-[10px] font-mono uppercase tracking-widest text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded mb-2 border border-amber-400/40">Contacto Directo</div>
+<h3 class="text-xl font-semibold text-white tracking-tight mb-2">Solicitar Disponibilidad</h3>
+<p class="text-xs text-slate-400 font-light mb-6"><span class="material-symbols-outlined text-[16px] text-amber-400">location_on</span>
+            Alejandro Carrión y Benjamín Carrión (esquina), sector ECU 911, Riobamba, Ecuador</p>
+<form class="space-y-4" onsubmit="event.preventDefault(); alert('¡Gracias por contactar a ZUNO Studio! Nos comunicaremos contigo en breve.');">
+<div>
+<label class="block text-xs font-medium text-slate-300 mb-1.5">Nombre completo *</label>
+<input class="w-full px-3.5 py-2.5 rounded-xl bg-black/60 border border-white/15 text-white placeholder-slate-500 text-xs focus:outline-none focus:border-amber-400 transition-colors" placeholder="Ej. Andrea &amp; Carlos" required="" type="text">
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+<div>
+<label class="block text-xs font-medium text-slate-300 mb-1.5">Teléfono / WhatsApp *</label>
+<input class="w-full px-3.5 py-2.5 rounded-xl bg-black/60 border border-white/15 text-white placeholder-slate-500 text-xs focus:outline-none focus:border-amber-400 transition-colors" placeholder="+593 98 751 0407" required="" type="tel">
+</div>
+<div>
+<label class="block text-xs font-medium text-slate-300 mb-1.5">Correo electrónico *</label>
+<input class="w-full px-3.5 py-2.5 rounded-xl bg-black/60 border border-white/15 text-white placeholder-slate-500 text-xs focus:outline-none focus:border-amber-400 transition-colors" placeholder="nombre@correo.com" required="" type="email">
+</div>
+</div>
+<div>
+<label class="block text-xs font-medium text-slate-300 mb-1.5">Tipo de Evento o Sesión</label>
+<select class="w-full px-3.5 py-2.5 rounded-xl bg-black/60 border border-white/15 text-white text-xs focus:outline-none focus:border-amber-400 transition-colors">
+<option class="bg-neutral-900 text-white" value="boda">Bodas &amp; Enlaces de Destino</option>
+<option class="bg-neutral-900 text-white" value="quince">Quince Años &amp; Gala</option>
+<option class="bg-neutral-900 text-white" value="editorial">Retrato Editorial &amp; Moda</option>
+<option class="bg-neutral-900 text-white" value="comercial">Cinematografía Comercial</option>
+<option class="bg-neutral-900 text-white" value="otro">Otro / Consulta Especial</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-medium text-slate-300 mb-1.5">Cuéntanos los detalles (fecha, lugar, ideas)</label>
+<textarea class="w-full px-3.5 py-2.5 rounded-xl bg-black/60 border border-white/15 text-white placeholder-slate-500 text-xs focus:outline-none focus:border-amber-400 transition-colors resize-none" placeholder="Fecha tentativa, ciudad o locación y qué momentos deseas inmortalizar..." rows="3"></textarea>
+</div>
+<button class="w-full py-3 rounded-xl bg-gradient-to-r from-amber-400 to-amber-500 text-black text-xs font-bold uppercase tracking-wider shadow-lg hover:from-amber-300 hover:to-amber-400 transition-all active:scale-95 flex items-center justify-center gap-2 mt-4 cursor-pointer" type="submit">
+<span>Enviar Solicitud</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</form>
+</div>
+</div>
+</div>
+<!-- Official Social Media Channels: Only Instagram, Facebook, TikTok, YouTube -->
+<div class="border-t border-white/10 pt-10">
+<div class="text-center mb-6">
+<span class="text-[11px] font-mono tracking-widest uppercase text-amber-400 block mb-1">// REDES OFICIALES</span>
+<h4 class="text-lg font-semibold text-white tracking-tight uppercase">Sigue Nuestro Trabajo</h4>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4"><!-- Instagram -->
+<a class="group p-4 rounded-xl bg-surface-container-low border border-white/10 hover:border-amber-400/40 hover:bg-surface-container transition-all flex flex-col items-center justify-center text-center gap-2.5" href="https://instagram.com" target="_blank">
+<div class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center group-hover:scale-110 group-hover:text-amber-400 transition-all text-white">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</div>
+<span class="text-xs font-semibold text-white tracking-wide">Instagram</span>
+<span class="text-[11px] font-mono text-slate-400">@vilvo.studio</span>
+</a>
+<!-- Facebook -->
+<a class="group p-4 rounded-xl bg-surface-container-low border border-white/10 hover:border-amber-400/40 hover:bg-surface-container transition-all flex flex-col items-center justify-center text-center gap-2.5" href="https://facebook.com" target="_blank">
+<div class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center group-hover:scale-110 group-hover:text-amber-400 transition-all text-white">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg>
+</div>
+<span class="text-xs font-semibold text-white tracking-wide">Facebook</span>
+<span class="text-[11px] font-mono text-slate-400">VILVO Studio</span>
+</a>
+<!-- TikTok -->
+<a class="group p-4 rounded-xl bg-surface-container-low border border-white/10 hover:border-amber-400/40 hover:bg-surface-container transition-all flex flex-col items-center justify-center text-center gap-2.5" href="https://tiktok.com" target="_blank">
+<div class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center group-hover:scale-110 group-hover:text-amber-400 transition-all text-white">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.24 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"></path></svg>
+</div>
+<span class="text-xs font-semibold text-white tracking-wide">TikTok</span>
+<span class="text-[11px] font-mono text-slate-400">@vilvo</span>
+</a>
+<!-- YouTube -->
+<a class="group p-4 rounded-xl bg-surface-container-low border border-white/10 hover:border-amber-400/40 hover:bg-surface-container transition-all flex flex-col items-center justify-center text-center gap-2.5" href="https://youtube.com" target="_blank">
+<div class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center group-hover:scale-110 group-hover:text-amber-400 transition-all text-white">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+</div>
+<span class="text-xs font-semibold text-white tracking-wide">YouTube</span>
+<span class="text-[11px] font-mono text-slate-400">VILVO Cinema</span>
+</a></div>
+</div>
+</div>
+</section>
+<!-- Lightbox Modal for 3D Gallery -->
+<div class="fixed inset-0 z-[200] items-center justify-center bg-black/90 backdrop-blur-2xl p-4 md:p-8 transition-opacity duration-300 hidden" id="spatial-lightbox">
+<div class="relative max-w-4xl w-full max-h-[90vh] bg-surface-container-high/90 border border-white/15 rounded-3xl overflow-hidden flex flex-col md:flex-row shadow-2xl">
+<button class="absolute top-4 right-4 z-30 w-10 h-10 rounded-full bg-black/60 text-white hover:bg-white/20 flex items-center justify-center backdrop-blur-md transition-all" id="spatial-lightbox-close">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+<div class="flex-1 bg-black flex items-center justify-center overflow-hidden min-h-[300px] md:min-h-[480px]">
+<img alt="Detalle Fotográfico" class="w-full h-full max-h-[75vh] object-contain" id="spatial-lightbox-img" src="https://lh3.googleusercontent.com/aida/AEtjO1V1cI8DeJ32dURU6mphdWoRKvHZv6Qzv5YP2Oy5ZL6bPpxaLxKgmC8xEDNkNVAM8xQ52l71ycaKp7hoBDbJ8eOpNMVoshn46hvFZT3GLM4HuhBPnh5H7U1PFloH5VqIvh5JqouV5YVgUHkj4hmxLn8NqcQ1KPHEp_QDJVr4MHWY7xAq8ou49ZfnsvDm83z01Q3-QnDoKPIIw5W3S9lhlM9gjRvwdhWSZ4s4z2EF6SkT5Y-lQr1bLLkPgPk">
+</div>
+<div class="p-6 md:p-8 flex flex-col justify-between w-full md:w-80 bg-surface-container-low border-t md:border-t-0 md:border-l border-white/10">
+<div>
+<div class="inline-block px-2.5 py-1 rounded bg-amber-500/10 text-amber-300 font-mono text-[11px] uppercase tracking-wider mb-2" id="spatial-lightbox-category">Exteriores Editorial</div>
+<h3 class="font-headline-lg-mobile text-xl text-on-surface font-semibold mb-2" id="spatial-lightbox-title">Retrato Trigal Dorado</h3>
+<p class="font-body-md text-sm text-on-surface-variant leading-relaxed mb-6" id="spatial-lightbox-desc">Retrato fine-art entre flores silvestres doradas y bosque otoñal iluminado por el sol.</p>
+</div>
+<div class="pt-4 border-t border-white/10 space-y-2 font-mono text-xs text-white/60">
+<div class="flex justify-between"><span>Resolución:</span><span class="text-white">Pro Fusion 48MP</span></div>
+<div class="flex justify-between"><span>Perfil:</span><span class="text-white">Apple Log 2 / RAW</span></div>
+<div class="flex justify-between"><span>Estudio:</span><span class="text-amber-300">ZUNO Cinematics</span></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Environment Section -->
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-lg px-margin-page flex flex-col gap-stack-md bg-finish-space-black border-t border-surface-variant">
+<div class="flex flex-wrap gap-4 mb-4">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface hover:underline transition-colors duration-200" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface hover:underline transition-colors duration-200" href="#">Terms of Use</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface hover:underline transition-colors duration-200" href="#">Sales and Refunds</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface hover:underline transition-colors duration-200" href="#">Legal</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface hover:underline transition-colors duration-200" href="#">Site Map</a>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Copyright © 2024 VILVO Studio. Todos los derechos reservados.</p>
+</footer>
+<script>
+  // Detect touch/tablet environment
+  const isTouchOrTablet = () => {
+    return ('ontouchstart' in window) || 
+           (navigator.maxTouchPoints > 0) || 
+           (window.matchMedia('(max-width: 1024px)').matches) || 
+           (window.matchMedia('(pointer: coarse)').matches);
+  };
+
+  // Mouse tracking for glow and tilt effects (desktop pointer)
+  document.addEventListener('mousemove', (e) => {
+    if (isTouchOrTablet()) return;
+    const cards = document.querySelectorAll('.interactive-card, .glow-effect');
+    cards.forEach(card => {
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      
+      const xPercent = x / rect.width;
+      const yPercent = y / rect.height;
+      
+      if(card.classList.contains('interactive-card')) {
+        card.style.setProperty('--mouse-x', (xPercent - 0.5) * 2);
+        card.style.setProperty('--mouse-y', (yPercent - 0.5) * -2);
+      }
+      
+      if(card.classList.contains('glow-effect')) {
+         card.style.setProperty('--mouse-x', xPercent);
+         card.style.setProperty('--mouse-y', yPercent);
+      }
+    });
+  });
+
+  // Click to toggle straightened / front-facing state intact for desktop and touch
+  document.querySelectorAll('.interactive-card').forEach(card => {
+    card.addEventListener('click', () => {
+      card.classList.toggle('straightened');
+    });
+  });
+
+  // Tablet & Touch automatic viewport straightening via continuous IntersectionObserver
+  const setupTabletScrollStraighten = () => {
+    const cardObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (isTouchOrTablet()) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('straightened');
+          } else {
+            entry.target.classList.remove('straightened');
+          }
+        }
+      });
+    }, {
+      root: null,
+      threshold: 0.15,
+      rootMargin: '0px 0px -5% 0px'
+    });
+
+    document.querySelectorAll('.interactive-card').forEach(card => {
+      cardObserver.observe(card);
+    });
+
+    const checkVisibility = () => {
+      if (!isTouchOrTablet()) return;
+      document.querySelectorAll('.interactive-card').forEach(card => {
+        const rect = card.getBoundingClientRect();
+        const inView = (rect.top < window.innerHeight * 0.85) && (rect.bottom > window.innerHeight * 0.15);
+        if (inView) {
+          card.classList.add('straightened');
+        }
+      });
+    };
+
+    window.addEventListener('scroll', checkVisibility, { passive: true });
+    window.addEventListener('resize', checkVisibility, { passive: true });
+    checkVisibility();
+  };
+
+  setupTabletScrollStraighten();
+
+  // Highlights Carousel Auto-play
+  const carousel = document.getElementById('highlights-carousel');
+  if (carousel) {
+    const cards = carousel.querySelectorAll('.snap-center');
+    let currentIndex = 0;
+    let autoplayInterval;
+    const delay = 2000;
+
+    const startAutoplay = () => {
+      stopAutoplay();
+      autoplayInterval = setInterval(() => {
+        currentIndex = (currentIndex + 1) % cards.length;
+        scrollToIndex(currentIndex);
+      }, delay);
+    };
+
+    const stopAutoplay = () => {
+      clearInterval(autoplayInterval);
+    };
+
+    const scrollToIndex = (index) => {
+      if (!cards[index]) return;
+      const targetLeft = cards[index].offsetLeft - carousel.offsetLeft - (carousel.clientWidth - cards[index].clientWidth) / 2;
+      carousel.scrollTo({
+        left: targetLeft,
+        behavior: 'smooth'
+      });
+    };
+
+    carousel.addEventListener('mouseenter', stopAutoplay);
+    carousel.addEventListener('mouseleave', startAutoplay);
+    carousel.addEventListener('touchstart', stopAutoplay, { passive: true });
+    carousel.addEventListener('touchend', startAutoplay, { passive: true });
+    
+    let scrollTimeout;
+    carousel.addEventListener('scroll', () => {
+      clearTimeout(scrollTimeout);
+      scrollTimeout = setTimeout(() => {
+        let minDistance = Infinity;
+        let closestIndex = 0;
+        const carouselCenter = carousel.scrollLeft + carousel.clientWidth / 2;
+        
+        cards.forEach((card, index) => {
+          const cardCenter = card.offsetLeft - carousel.offsetLeft + card.clientWidth / 2;
+          const distance = Math.abs(carouselCenter - cardCenter);
+          if (distance < minDistance) {
+            minDistance = distance;
+            closestIndex = index;
+          }
+        });
+        currentIndex = closestIndex;
+      }, 150);
+    }, { passive: true });
+
+    startAutoplay();
+  }
+
+  // Intersection Observer for scroll animations
+  const observerOptions = {
+    root: null,
+    rootMargin: '0px',
+    threshold: 0.1
+  };
+
+  const observer = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('.animate-on-scroll').forEach((element) => {
+    observer.observe(element);
+  });
+
+  // --- INTERACTIVE CSS 3D CYLINDRICAL SPATIAL GALLERY ---
+  const initSpatial3DCylinder = () => {
+    const cylinder = document.getElementById('spatial-cylinder');
+    const scene = document.getElementById('spatial-scene');
+    const counterEl = document.getElementById('spatial-photo-counter');
+    const titleEl = document.getElementById('spatial-photo-title');
+    const prevBtn = document.getElementById('spatial-prev-btn');
+    const nextBtn = document.getElementById('spatial-next-btn');
+
+    if (!cylinder || !scene) return;
+
+    const cards = Array.from(cylinder.querySelectorAll('.spatial-card-mesh'));
+    const totalCards = cards.length;
+    const angleStep = 360 / totalCards;
+    
+    // Calculate radius dynamically to fit cards perfectly on mobile & desktop
+    const updateCylinderRadius = () => {
+      const isMobile = window.innerWidth < 640;
+      const radius = isMobile ? 310 : 380;
+      cards.forEach((card, i) => {
+        const angle = i * angleStep;
+        card.style.transform = `rotateY(${angle}deg) translateZ(${radius}px)`;
+      });
+    };
+    updateCylinderRadius();
+    window.addEventListener('resize', updateCylinderRadius);
+
+    let currentRotation = 0;
+    let targetRotation = 0;
+    let isDragging = false;
+    let startX = 0;
+    let previousX = 0;
+    let dragVelocity = 0;
+    let hasMoved = false;
+
+    const updateHUD = () => {
+      // Normalize angle to find active front card
+      let norm = (-targetRotation % 360 + 360) % 360;
+      let activeIndex = Math.round(norm / angleStep) % totalCards;
+      const activeCard = cards[activeIndex];
+      if (activeCard && counterEl && titleEl) {
+        const title = activeCard.getAttribute('data-title') || 'Fotografía';
+        counterEl.textContent = `${activeIndex + 1} / ${totalCards}`;
+        titleEl.textContent = title;
+      }
+    };
+
+    // Auto-rotation loop with smooth lerping
+    let autoRotate = true;
+    const animate = () => {
+      if (autoRotate && !isDragging) {
+        targetRotation -= 0.16; // gentle cinematic rotation
+      }
+      
+      if (!isDragging) {
+        dragVelocity *= 0.92;
+        targetRotation += dragVelocity;
+      }
+
+      currentRotation += (targetRotation - currentRotation) * 0.1;
+      cylinder.style.transform = `rotateY(${currentRotation}deg)`;
+      
+      updateHUD();
+      requestAnimationFrame(animate);
+    };
+    requestAnimationFrame(animate);
+
+    // Pointer Drag Handlers
+    const onStart = (clientX) => {
+      isDragging = true;
+      autoRotate = false;
+      startX = clientX;
+      previousX = clientX;
+      dragVelocity = 0;
+      hasMoved = false;
+    };
+
+    const onMove = (clientX) => {
+      if (!isDragging) return;
+      const deltaX = clientX - previousX;
+      previousX = clientX;
+      
+      if (Math.abs(clientX - startX) > 6) {
+        hasMoved = true;
+      }
+
+      dragVelocity = deltaX * 0.35;
+      targetRotation += deltaX * 0.35;
+    };
+
+    const onEnd = () => {
+      if (!isDragging) return;
+      isDragging = false;
+      // Re-enable auto rotate after 4s idle
+      setTimeout(() => {
+        if (!isDragging) autoRotate = true;
+      }, 4000);
+    };
+
+    scene.addEventListener('mousedown', (e) => {
+      e.preventDefault();
+      onStart(e.clientX);
+    });
+    window.addEventListener('mousemove', (e) => onMove(e.clientX));
+    window.addEventListener('mouseup', onEnd);
+
+    scene.addEventListener('touchstart', (e) => {
+      if (e.touches.length > 0) onStart(e.touches[0].clientX);
+    }, { passive: true });
+    window.addEventListener('touchmove', (e) => {
+      if (e.touches.length > 0) onMove(e.touches[0].clientX);
+    }, { passive: true });
+    window.addEventListener('touchend', onEnd);
+
+    // Navigation buttons
+    if (prevBtn) {
+      prevBtn.onclick = (e) => {
+        e.stopPropagation();
+        autoRotate = false;
+        targetRotation += angleStep;
+        setTimeout(() => { autoRotate = true; }, 5000);
+      };
+    }
+    if (nextBtn) {
+      nextBtn.onclick = (e) => {
+        e.stopPropagation();
+        autoRotate = false;
+        targetRotation -= angleStep;
+        setTimeout(() => { autoRotate = true; }, 5000);
+      };
+    }
+
+    // Lightbox modal logic
+    const lightbox = document.getElementById('spatial-lightbox');
+    const lightboxImg = document.getElementById('spatial-lightbox-img');
+    const lightboxTitle = document.getElementById('spatial-lightbox-title');
+    const lightboxDesc = document.getElementById('spatial-lightbox-desc');
+    const lightboxCat = document.getElementById('spatial-lightbox-category');
+    const lightboxClose = document.getElementById('spatial-lightbox-close');
+
+    cards.forEach(card => {
+      card.addEventListener('click', (e) => {
+        if (hasMoved) return;
+        const imgEl = card.querySelector('img');
+        if (!imgEl || !lightbox) return;
+
+        lightboxImg.src = imgEl.src;
+        lightboxTitle.textContent = card.getAttribute('data-title') || '';
+        lightboxDesc.textContent = card.getAttribute('data-desc') || '';
+        lightboxCat.textContent = card.getAttribute('data-category') || 'VILVO PORTFOLIO';
+
+        lightbox.classList.remove('hidden');
+        lightbox.classList.add('flex');
+      });
+    });
+
+    const closeLightbox = () => {
+      if (!lightbox) return;
+      lightbox.classList.add('hidden');
+      lightbox.classList.remove('flex');
+    };
+
+    if (lightboxClose) lightboxClose.onclick = closeLightbox;
+    if (lightbox) {
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+    }
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initSpatial3DCylinder);
+  } else {
+    initSpatial3DCylinder();
+  }
+</script>
+
+
+
+
+</body></html>
